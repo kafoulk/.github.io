@@ -1959,3 +1959,147 @@ figcaption {
 		body.is-preload #footer {
 			opacity: 0;
 		}
+
+		/* --- Lightbox / Modal Styles --- */
+.lightbox {
+  display: none; /* Hidden by default */
+  position: fixed;
+  z-index: 10000; /* High z-index to sit on top of your header */
+  padding-top: 50px;
+  left: 0;
+  top: 0;
+  width: 100%;
+  height: 100%;
+  overflow: auto;
+  background-color: rgba(0, 0, 0, 0.95); /* Deep black background */
+  backdrop-filter: blur(5px); /* Optional: blurs the background content */
+}
+
+/* The Image inside the modal */
+.lightbox-content {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 900px; /* Limits max width on large screens */
+  max-height: 80vh; /* Keeps image from being too tall */
+  object-fit: contain;
+  cursor: zoom-in;
+  transition: transform 0.3s ease; /* Smooth zoom */
+}
+
+/* The Zoomed State */
+.lightbox-content.zoomed {
+  transform: scale(1.75); /* Zoom level */
+  cursor: zoom-out; 
+  max-width: none; /* Allows image to expand fully */
+  max-height: none;
+}
+
+/* Caption Text */
+#lightbox-caption {
+  margin: auto;
+  display: block;
+  width: 80%;
+  max-width: 700px;
+  text-align: center;
+  color: #ccc;
+  padding: 15px 0;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+/* Close Button */
+.lightbox-close {
+					-moz-transition: background-color 0.2s ease-in-out;
+					-webkit-transition: background-color 0.2s ease-in-out;
+					-ms-transition: background-color 0.2s ease-in-out;
+					transition: background-color 0.2s ease-in-out;
+					content: '';
+					display: block;
+					position: absolute;
+					top: 2rem;
+					right: 2rem;
+					width: 2.5rem;
+					height: 2.5rem;
+					border-radius: 100%;
+					background-position: center;
+					background-image: url("data:image/svg+xml;charset=utf8,%3Csvg xmlns='http://www.w3.org/2000/svg' xmlns:xlink='http://www.w3.org/1999/xlink' width='20px' height='20px' viewBox='0 0 20 20' zoomAndPan='disable'%3E%3Cstyle%3Eline %7B stroke: %23ffffff%3B stroke-width: 1%3B %7D%3C/style%3E%3Cline x1='2' y1='2' x2='18' y2='18' /%3E%3Cline x1='18' y1='2' x2='2' y2='18' /%3E%3C/svg%3E");
+					background-size: 20px 20px;
+					background-repeat: no-repeat;
+}
+
+.lightbox-close:hover,
+.lightbox-close:focus {
+  color: #bbb;
+  text-decoration: none;
+  cursor: pointer;
+	background-color: #ffffff5e;
+    color: #000000;
+    border-color: #ffffff;
+    transform: translateY(-2px); /* Slight lift */
+}
+
+/* Small instruction text */
+.zoom-instruction {
+  text-align: center;
+  color: #666;
+  font-size: 0.8rem;
+  margin-top: 5px;
+}
+
+
+
+/* Responsive adjustments */
+@media only screen and (max-width: 700px) {
+  .lightbox-content {
+    width: 95%;
+  }
+}
+
+/* --- Skills Section (Home Page) --- */
+.skills-container {
+    margin-top: 2rem;
+    margin-bottom: 2rem;
+    width: 100%;
+}
+
+.skills-list {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center; /* Centers the pills */
+    gap: 10px; /* Space between pills */
+}
+
+.skills-list li {
+    display: inline-block;
+    border: 1px solid rgba(255, 255, 255, 0.5); /* Semi-transparent white border */
+    background-color: rgba(0, 0, 0, 0.3); /* Dark transparent background */
+    color: #ffffff;
+    padding: 0.4rem 1rem;
+    border-radius: 2rem; /* Makes them pill-shaped */
+    font-size: 0.8rem;
+    font-weight: 600;
+    letter-spacing: 0.1em;
+    text-transform: uppercase;
+    transition: all 0.2s ease-in-out;
+    cursor: default;
+}
+
+
+
+/* Style the icons inside the pills */
+.skills-list li i {
+    margin-right: 5px;
+    color: inherit; /* Icon takes the text color */
+}
+
+/* Responsive adjustment for mobile */
+@media screen and (max-width: 480px) {
+    .skills-list li {
+        font-size: 0.7rem;
+        padding: 0.3rem 0.8rem;
+    }
+}

@@ -93,6 +93,15 @@
               right place. Take a look around, and if something sparks an idea,
               send me a message. I’d love to hear from you.
             </p>
+            <div class="skills-container">
+              <ul class="skills-list">
+                  <li><i class="fa-brands fa-js"></i> Front-End Development</li>
+                  <li><i class="fa-solid fa-pen-nib"></i> UX Design</li>
+                  <li><i class="fa-solid fa-bullhorn"></i> Digital Marketing</li>
+                  <li><i class="fa-solid fa-list-check"></i> Project Management</li>
+                  <li><i class="fa-solid fa-chart-line"></i> Analytics</li>
+              </ul>
+          </div>
           </div>
         </div>
         <nav>
@@ -925,7 +934,7 @@
           </p>
           <a href="#contact" style="border-bottom: none" aria-label="Navigation to contact and top"
             ><button>Contact Me Today</button></a
-          ><a href="#work" style="margin-left: 20px">Back to the top</a>
+          ><a href="#about" style="margin-left: 20px">Back to the top</a>
         </article>
 
         <!-- Contact -->
@@ -1035,6 +1044,14 @@
       </footer>
     </div>
 
+    <!-- Lightbox Modal -->
+    <div id="lightbox-modal" class="lightbox" role="dialog" aria-hidden="true" aria-label="Image lightbox">
+      <button class="lightbox-close" aria-label="Close lightbox"></button>
+      <img id="lightbox-img" class="lightbox-content" alt="" />
+      <div id="lightbox-caption"></div>
+      <div class="zoom-instruction">Click image to zoom</div>
+    </div>
+
     <!-- BG -->
     <div id="bg"></div>
 
@@ -1052,5 +1069,6 @@
     <script src="assets/js/tabs.js"></script>
     <script src="assets/js/text-resizer.js"></script>
     <script type="module" src="assets/js/typeShuffle.js"></script>
+    <script src="assets/js/lightbox.js"></script>
   </body>
 </html>
