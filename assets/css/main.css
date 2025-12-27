@@ -68,12 +68,21 @@ input, select, textarea {
 }
 .tabs {
   display: flex; 
-  gap: 1rem;
+  gap: .5rem;
   margin-bottom: 1rem;
   overflow: hidden;
+  width:100%;
+  padding: 0;       
+  list-style: none;
 }
-.tab {
-	flex: 1 1 0;   
+.tablink {
+min-width: 0;
+  text-align: center;
+  white-space: nowrap;
+  overflow: hidden;
+    padding: 0;       
+  list-style: none;
+  flex: 1 1 auto;
 }
 .tabcontent {
   display: block;     
